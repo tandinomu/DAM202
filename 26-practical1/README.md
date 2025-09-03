@@ -1,0 +1,1 @@
+create vertual environment :  python3 -m venv omu    
